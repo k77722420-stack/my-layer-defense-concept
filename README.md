@@ -21,6 +21,10 @@ A layered security design, built from the ground up on one principle: **hold you
 | Decoy | Honeypot — no real data, no path onward, watch post never a weapon | PLANNED — Jan 5, 2027 |
 | Watching | Wireshark observability | PLANNED — Jan 2027 |
 
+## Build records & evidence
+
+🧱 **[Build Record — Docker, My Own Cloud, and My First Virtual Machine](build-record-docker-cloud-and-first-vm.md)** — the dated, photographed evidence for the built layers: Docker installed and proven (Nov 20, 2026), the home cloud built on it (Nov 22), and the first VM, kenvm (Nov 23) — with the Compose blueprint and build photos filed in [`evidence/`](evidence/).
+
 ## The rules of this repo
 
 - **Publish the pattern, never the instance.** The design is public. Live addresses, ports, network maps, and keys are never published.
